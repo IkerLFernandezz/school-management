@@ -1,0 +1,8 @@
+backend
+
+cd school-back
+php -d display_errors=1 127.0.0.1:8000 -t public
+
+frontend
+
+cd school-front
